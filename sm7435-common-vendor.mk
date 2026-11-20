@@ -831,6 +831,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccsyshal_aidl-service.xml \
     adpl \
     adsprpcd \
+    batt_health \
     cdsprpcd \
     charge_only_mode \
     cnd \
